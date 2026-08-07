@@ -1,0 +1,45 @@
+# ── Dataset (large files, auto-downloaded by torchvision) ────────────────────
+data/
+
+# ── Generated results (plots, benchmark outputs, checkpoints) ────────────────
+results/
+
+# ── Personal notes & planning docs (not part of the public repo) ─────────────
+daily_progress/
+README.md
+implementation_plan.md
+edge_optimized_cnn_implementation_plan.md
+edge_optimized_cnn_implementation_plan.pdf
+walkthrough.md
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Model checkpoints (tracked separately via releases or LFS) ───────────────
+*.pt
+*.pth
+*.onnx
+
+# ── OS files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
